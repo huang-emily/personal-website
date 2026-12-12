@@ -22,6 +22,14 @@
                 {
                     tool_name: "Excel",
                     icon: "/excel.svg",
+                },
+                {
+                    tool_name: "Claude",
+                    icon: "/claude.svg",
+                },
+                {
+                    tool_name: "Gemini",
+                    icon: "/google-gemini.svg",
                 }
             ]
         },
@@ -93,16 +101,16 @@
             {#each tools as tool}
                 <div class="mt-2 border-2 border-dashed rounded-2xl p-2 pr-4 md:p-6">
                     <h1 class="text-center text-lg md:text-xl lg:text-2xl font-medium mb-2">{tool.category}</h1>
-                    
-                    <div class="font-light my-3 grid grid-cols-2 md:grid-cols-3 justify-items-center gap-x-4 gap-y-4">
+
+                    <div class="font-light my-3 flex flex-wrap justify-center gap-x-4 gap-y-4">
                         {#each tool.list as item}
-                            <div class="flex flex-row gap-x-1 items-center">
+                            <div class="flex flex-row justify-center items-center gap-x-1 grow
+                                        basis-[calc(50%-0.5rem)] md:basis-[calc((100%-2rem)/3)]">
                                 <img class="w-8 {item.invertDark ? 'dark:invert' : ''}" src={item.icon} alt="{item.tool_name} icon" />
-                                <h2 class="text-sm sm:text-md md:text-lg lg:text-xl">{item.tool_name}</h2>
+                                <h2 class="w-min text-sm sm:text-base md:text-lg lg:text-xl">{item.tool_name}</h2>
                             </div>
                         {/each}
                     </div>
-                    
                 </div>
             {/each}
         </div>

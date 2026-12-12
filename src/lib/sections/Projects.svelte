@@ -16,14 +16,14 @@
             description: "Web application that visualizes mass shooting data in the United States of America from 2014-2023",
             tools: "Python (NumPy, Pandas, Matplotlib, Seaborn, Streamlit), SQL, Tableau",
         },
-        {
-            name: "Pedestrian Safety Analysis",
-            picture: "/keepmesafe-snapshot.webp",
-            url: "https://keep-me-safe.onrender.com/",
-            github: "https://github.com/huang-emily/keep-me-SaFe",
-            description: "Web application that visualizes San Francisco's traffic collision data with a route-based accident prediction feature",
-            tools: "Python (Plotly, NumPy, Pandas, Flask), JavaScript, HTML/CSS, Bootstrap, Google Maps APIs",
-        },
+        // {
+        //     name: "Pedestrian Safety Analysis",
+        //     picture: "/keepmesafe-snapshot.webp",
+        //     url: "https://keep-me-safe.onrender.com/",
+        //     github: "https://github.com/huang-emily/keep-me-SaFe",
+        //     description: "Web application that visualizes San Francisco's traffic collision data with a route-based accident prediction feature",
+        //     tools: "Python (Plotly, NumPy, Pandas, Flask), JavaScript, HTML/CSS, Bootstrap, Google Maps APIs",
+        // },
 
     ]
 

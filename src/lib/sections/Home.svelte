@@ -1,7 +1,7 @@
 <section id="home" class="mt-5 md:mt-10 lg:mt-15">
     <div class="flex flex-col md:flex-row md:items-center md:gap-x-4">
         <!-- character svg -->
-        <svg class="w-40 mx-auto md:w-sm md:mx-0 lg:w-100"
+        <svg class="w-40 mx-auto md:w-120 md:mx-0 lg:w-150"
             version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
             viewBox="0 0 624 1024" enable-background="new 0 0 624 1024" xml:space="preserve">
             <path fill="currentColor" opacity="1.000000" stroke="none" 
@@ -493,11 +493,32 @@
                     <h1 class="whitespace-nowrap text-2xl md:text-3xl lg:text-4xl">hi, i'm <span class="font-bold underline decoration-wavy decoration-3 decoration-sky-500"> Emily Huang</span>!</h1>
                 </div>
 
-                <div class="font-light text-xs sm:text-sm md:text-md lg:text-[1rem]">
-                    <p class="pt-4">I'm a <span class="font-semibold">Trends Data Research Manager @ YouTube</span> supporting cultural 
-                        and gaming trends research with <span class="font-semibold">5+ years in product strategy at Microsoft</span>.</p>
+            
+                <div class="font-light text-xs md:text-sm lg:text-[1rem]">
+                    <p class="pt-4">I'm a data analyst based in Chino Hills, CA who most recently worked as a <span class="font-semibold">Trends Data Research Manager @ YouTube</span> after <span class="font-semibold">5+ years in product strategy at Microsoft</span>.</p>
                 
-                    <p class="pt-4 font-light">A bit more about me:</p>
+                    <p class="pt-4 font-light">Some career highlights include:</p>
+                    <div class="list-none flex flex-col gap-y-1">
+
+                        <li class="flex gap-x-1 font-light">  
+                            <span class="text-sky-500" aria-hidden="true">✦</span>
+                            <p><b class="font-medium">Youtube</b> - fact-checked big published insights (like GTA 6) and built real-time World Cup dashboards</p>
+                        </li>
+
+                        <li class="flex gap-x-1 font-light">  
+                            <span class="text-sky-500" aria-hidden="true">✦</span>
+                            <p><b class="font-medium">Microsoft</b> - turned consumer research into pitches, including a filed patent</p>
+                        </li>
+
+                        <li class="flex gap-x-1 font-light">  
+                            <span class="text-sky-500" aria-hidden="true">✦</span>
+                            <p><b class="font-medium">Nike</b> - used Bayesian causal inference to figure out whether a campaign actually made an impact</p>
+                        </li>
+                    </div>
+
+                    <p class="pt-4 font-light">When I'm not in a spreadsheet, you'll find me either playing tabletop and video games, planning my next trip, or practicing piano! :)</p>
+
+                    <!-- <p class="pt-4 font-light">A bit more about me:</p>
                     <div class="list-none flex flex-col gap-y-1">
                         <li class="flex gap-x-1 font-light">  
                             <span class="text-sky-500" aria-hidden="true">✦</span>
@@ -513,7 +534,7 @@
                             <span class="text-sky-500" aria-hidden="true">✦</span>
                             <p>Enjoys playing video and board games, watching live theater, and practicing piano :)</p>
                         </li>
-                    </div>
+                    </div> -->
                 </div>
             </div>
         </div>
